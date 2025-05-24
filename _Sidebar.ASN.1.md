@@ -1,1 +1,0 @@
-This area serves to document Juptune's ASN.1 support in depth, as well as provide documentation for the `dasn1` tool.
